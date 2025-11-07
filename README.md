@@ -1,70 +1,114 @@
-# Getting Started with Create React App
+🧬 Rick & Morty – Mini Application React
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Une petite application React qui consomme l’API publique de Rick and Morty pour afficher une liste de 20 personnages avec leurs principales caractéristiques (nom, statut, espèce, genre, origine, localisation et image).
 
-## Available Scripts
+🎯 Objectif de l’exercice
 
-In the project directory, you can run:
+L’objectif est d’apprendre à :
 
-### `npm start`
+Créer une application React simple avec create-react-app
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Structurer un projet en suivant une logique MVC (Model – View – Controller) simplifiée
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Utiliser fetch pour consommer une API REST
 
-### `npm test`
+Gérer l’état et le cycle de vie d’un composant avec useState et useEffect
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Appliquer un peu de mise en page CSS pour afficher des cartes de personnages
 
-### `npm run build`
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+🏗️ Structure du projet
+src/
+│
+├── models/
+│   └── CharacterModel.js          # Définition du modèle de données d’un personnage
+│
+├── controllers/
+│   └── CharacterController.js     # Gère la logique d’appel API (fetch)
+│
+├── views/
+│   ├── CharacterCardView.js       # Composant d’affichage d’un personnage
+│   ├── CharacterCardView.css      # Style pour la carte d’un personnage
+│   ├── CharacterListView.js       # Liste des personnages
+│   └── CharacterListView.css      # Style pour la liste
+│
+├── App.js                         # Composant principal de l’application
+├── App.css                        # Style global
+└── index.js                       # Point d’entrée React
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
-### `npm run eject`
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+⚙️ Installation et lancement
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Cloner le projet
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+git clone https://github.com/ton-utilisateur/rick-and-morty-app.git
+cd rick-and-morty-app
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
 
-## Learn More
+Installer les dépendances
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+npm install
 
-To learn React, check out the [React documentation](https://reactjs.org/).
 
-### Code Splitting
+Lancer l’application
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+npm start
 
-### Analyzing the Bundle Size
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+L’application s’ouvrira automatiquement sur http://localhost:3000
 
-### Making a Progressive Web App
+🌐 API utilisée
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Nom : Rick and Morty API
 
-### Advanced Configuration
+Documentation : https://rickandmortyapi.com/documentation
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+Endpoint utilisé : https://rickandmortyapi.com/api/character
 
-### Deployment
+L’API ne nécessite aucune clé ni token, et retourne une liste de personnages sous forme de JSON.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+💡 Fonctionnalités principales
 
-### `npm run build` fails to minify
+Récupère les 20 premiers personnages de l’API
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Affiche leurs informations principales
+
+Présente chaque personnage dans une carte stylisée
+
+Gère les erreurs réseau avec un message en console
+
+Affichage d’un message de chargement pendant la récupération des données
+
+🎨 Aperçu du rendu
+
+Chaque carte affiche :
+
+L’image du personnage
+
+Son nom
+
+Son statut (vivant, mort, inconnu)
+
+Son espèce
+
+Son genre
+
+Son lieu d’origine et sa dernière localisation
+
+🚀 Améliorations possibles
+
+Ajouter la pagination pour naviguer entre les pages de résultats
+
+Implémenter une barre de recherche par nom de personnage
+
+Utiliser un framework CSS (Bootstrap, Tailwind)
+
+Gérer les erreurs avec une interface utilisateur (message visuel)
+
+Ajouter un dark mode 🌙
+
+🧠 Auteure de l’exercice
+
+Projet créé à titre pédagogique pour apprendre les bases de React, de la structure MVC et de la consommation d’API REST.
